@@ -1,4 +1,4 @@
-✍️ HANDWRITTEN WORD SEGMENTATION
+<h2 align="center"><strong>HANDWRITTEN WORD SEGMENTATION</strong></h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-DBEAFE?style=for-the-badge" />
@@ -54,7 +54,7 @@ Matplotlib
 Vision Foundation Models
 Image Processing and Segmentation
 
-<h2 id="comparison" align="center"><strong>📊 FOUNDATION MODEL COMPARISON</strong></h2>
+<h2 id="comparison" align="center"><strong> FOUNDATION MODEL COMPARISON</strong></h2>
 
 Evaluated on 120 handwritten Kannada documents using segmentation components, reported character yield, and average inference time.
 
@@ -71,7 +71,7 @@ MobileSAM	6,742
 
 Model Selection: SAM 2 was selected for further adaptation based on its reported character yield and visual segmentation outputs.
 
-<h2 id="performance" align="center"><strong>📈 FINE-TUNED MODEL PERFORMANCE</strong></h2>
+<h2 id="performance" align="center"><strong> FINE-TUNED MODEL PERFORMANCE</strong></h2>
 
 SAM-2.1 Tiny | Test Samples: 1,143
 
@@ -89,48 +89,51 @@ F1-Score	94.22%
 Pixel-level IoU	89.07%
 Average Inference Latency	56.18 ms/crop
 
-<h2 align="center"><strong>🖼️ VISUAL RESULTS</strong></h2>
+<h2 align="center"><strong> VISUAL RESULTS</strong></h2>
 
 Visual segmentation results demonstrate improved localization of handwritten text regions, more accurate segmentation masks, and better-aligned bounding boxes.
 
-<!-- Add your input and output images here -->
+<img width="524" height="188" alt="image" src="https://github.com/user-attachments/assets/9029c557-40c7-486a-8cb9-ea39cf975bd9" />
+
 
 <p align="center">
 <i>Input handwritten documents and corresponding segmentation outputs will be showcased here.</i>
 </p>
 
-<h2 id="workflow" align="center"><strong>⚙️ PROJECT WORKFLOW</strong></h2>
+<h2 id="workflow" align="center"><strong> PROJECT WORKFLOW</strong></h2>
 
-text
-       Handwritten Kannada Documents
-                    │
-                    ▼
-             Image Preprocessing
-                    │
-                    ▼
-        Foundation Model Evaluation
-                    │
-          ┌─────────┼─────────┐
-          ▼         ▼         ▼
-        SAM 2     FastSAM   MobileSAM
-          │
-          ▼
-       Model Selection
-          │
-          ▼
-    SAM-2.1 Tiny Fine-tuning
-          │
-          ▼
-      Model Evaluation
-          │
-          ▼
-    Segmentation Outputs
-          │
-          ▼
-   Kannada Word-Level Regions
+flowchart TD
+    A["📄 Handwritten Kannada Documents"] --> B["Image Preprocessing"]
+    B --> C["Foundation Model Evaluation"]
+
+    C --> D["SAM 2"]
+    C --> E["FastSAM"]
+    C --> F["MobileSAM"]
+
+    D --> G["Model Selection"]
+    E --> G
+    F --> G
+
+    G --> H["SAM-2.1 Tiny Fine-tuning"]
+    H --> I["Model Evaluation"]
+    I --> J["Segmentation Outputs"]
+    J --> K["Kannada Word-Level Regions"]
+
+    style A fill:#E0F2FE,stroke:#93C5FD,color:#1E3A8A
+    style B fill:#DCFCE7,stroke:#86EFAC,color:#14532D
+    style C fill:#F3E8FF,stroke:#C4B5FD,color:#581C87
+    style D fill:#DBEAFE,stroke:#93C5FD,color:#1E40AF
+    style E fill:#FCE7F3,stroke:#F9A8D4,color:#9D174D
+    style F fill:#FEF3C7,stroke:#FCD34D,color:#92400E
+    style G fill:#E0F2FE,stroke:#93C5FD,color:#1E3A8A
+    style H fill:#F3E8FF,stroke:#C4B5FD,color:#581C87
+    style I fill:#DCFCE7,stroke:#86EFAC,color:#14532D
+    style J fill:#FCE7F3,stroke:#F9A8D4,color:#9D174D
+    style K fill:#E0F2FE,stroke:#93C5FD,color:#1E3A8A
 
 
-<h2 align="center"><strong>✨ KEY CONTRIBUTIONS</strong></h2>
+
+<h2 align="center"><strong> KEY CONTRIBUTIONS</strong></h2>
 
 Comparative evaluation of three foundation-model-based segmentation approaches.
 Analysis of segmentation yield and computational efficiency.
@@ -140,7 +143,7 @@ Accurate segmentation masks and better-aligned bounding boxes.
 Evaluation using pixel accuracy, precision, recall, F1-score, and IoU.
 
 
-<h2 align="center"><strong>🎯 RESEARCH OUTCOME</strong></h2>
+<h2 align="center"><strong> RESEARCH OUTCOME</strong></h2>
 
 The experimental findings demonstrate the potential of vision foundation models and domain-specific fine-tuning for automated Kannada handwritten document segmentation.
 
