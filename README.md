@@ -3,10 +3,10 @@
 <p align="center">
 <img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-DBEAFE?style=for-the-badge" />
 <img src="https://img.shields.io/badge/COMPUTER%20VISION-FCE7F3?style=for-the-badge" />
-<img src="https://img.shields.io/badge/KANNADA%20DOCUMENTS-DCFCE7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HANDWRITTEN%20DOCUMENTS-DCFCE7?style=for-the-badge" />
 </p>
 
-<h2 align="center"><strong>Intelligent Word-Level Segmentation of Handwritten Kannada Documents</strong></h2>
+<h2 align="center"><strong>Intelligent Word-Level Segmentation of Handwritten  Documents</strong></h2>
 
 <p align="center">
 Exploring Vision Foundation Models for accurate and efficient handwritten Kannada text segmentation.
@@ -20,7 +20,7 @@ Exploring Vision Foundation Models for accurate and efficient handwritten Kannad
 <a href="#workflow"><img src="https://img.shields.io/badge/WORKFLOW-FFF0E5?style=for-the-badge" /></a>
 </p>
 
-<h2 id="overview" align="center"><strong>📌 PROJECT OVERVIEW</strong></h2>
+<h2 id="overview" align="center"><strong> PROJECT OVERVIEW</strong></h2>
 
 Handwritten Kannada word segmentation is challenging due to variations in handwriting styles, character structures, and word spacing.
 
@@ -28,7 +28,7 @@ This project presents a comparative analysis of three vision foundation models �
 
 Based on comparative evaluation, SAM-2.1 Tiny was selected for domain-specific fine-tuning to improve segmentation accuracy, text localization, and bounding-box alignment.
 
-<h2 id="technologies" align="center"><strong>🛠️ TECHNOLOGIES USED</strong></h2>
+<h2 id="technologies" align="center"><strong> TECHNOLOGIES USED</strong></h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -56,7 +56,7 @@ Image Processing and Segmentation
 
 <h2 id="comparison" align="center"><strong> FOUNDATION MODEL COMPARISON</strong></h2>
 
-Evaluated on 120 handwritten Kannada documents using segmentation components, reported character yield, and average inference time.
+Evaluated on 120 handwritten documents using segmentation components, reported character yield, and average inference time.
 
 1. Segmented Components & Processing Time
 Model	Components	Avg. Time / Document
@@ -93,11 +93,11 @@ Average Inference Latency	56.18 ms/crop
 
 Visual segmentation results demonstrate improved localization of handwritten text regions, more accurate segmentation masks, and better-aligned bounding boxes.
 
-<img width="524" height="188" alt="image" src="https://github.com/user-attachments/assets/9029c557-40c7-486a-8cb9-ea39cf975bd9" />
+<center><img width="524" height="188" alt="image" src="https://github.com/user-attachments/assets/9029c557-40c7-486a-8cb9-ea39cf975bd9" /></center>center>
 
 
 <p align="center">
-<i>Input handwritten documents and corresponding segmentation outputs will be showcased here.</i>
+
 </p>
 
 <h2 id="workflow" align="center"><strong> PROJECT WORKFLOW</strong></h2>
