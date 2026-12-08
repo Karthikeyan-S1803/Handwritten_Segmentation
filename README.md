@@ -93,7 +93,7 @@ Average Inference Latency	56.18 ms/crop
 
 Visual segmentation results demonstrate improved localization of handwritten text regions, more accurate segmentation masks, and better-aligned bounding boxes.
 
-<center><img width="524" height="188" alt="image" src="https://github.com/user-attachments/assets/9029c557-40c7-486a-8cb9-ea39cf975bd9" /></center>center>
+<center><img width="524" height="188" alt="image" src="https://github.com/user-attachments/assets/9029c557-40c7-486a-8cb9-ea39cf975bd9" /></center>
 
 
 <p align="center">
@@ -102,35 +102,7 @@ Visual segmentation results demonstrate improved localization of handwritten tex
 
 <h2 id="workflow" align="center"><strong> PROJECT WORKFLOW</strong></h2>
 
-flowchart TD
-    A["📄 Handwritten Kannada Documents"] --> B["Image Preprocessing"]
-    B --> C["Foundation Model Evaluation"]
-
-    C --> D["SAM 2"]
-    C --> E["FastSAM"]
-    C --> F["MobileSAM"]
-
-    D --> G["Model Selection"]
-    E --> G
-    F --> G
-
-    G --> H["SAM-2.1 Tiny Fine-tuning"]
-    H --> I["Model Evaluation"]
-    I --> J["Segmentation Outputs"]
-    J --> K["Kannada Word-Level Regions"]
-
-    style A fill:#E0F2FE,stroke:#93C5FD,color:#1E3A8A
-    style B fill:#DCFCE7,stroke:#86EFAC,color:#14532D
-    style C fill:#F3E8FF,stroke:#C4B5FD,color:#581C87
-    style D fill:#DBEAFE,stroke:#93C5FD,color:#1E40AF
-    style E fill:#FCE7F3,stroke:#F9A8D4,color:#9D174D
-    style F fill:#FEF3C7,stroke:#FCD34D,color:#92400E
-    style G fill:#E0F2FE,stroke:#93C5FD,color:#1E3A8A
-    style H fill:#F3E8FF,stroke:#C4B5FD,color:#581C87
-    style I fill:#DCFCE7,stroke:#86EFAC,color:#14532D
-    style J fill:#FCE7F3,stroke:#F9A8D4,color:#9D174D
-    style K fill:#E0F2FE,stroke:#93C5FD,color:#1E3A8A
-
+<center><img width="542" height="237" alt="image" src="https://github.com/user-attachments/assets/5b2bda7d-1d82-43b1-b977-a0057c69d2b7" /></center>
 
 
 <h2 align="center"><strong> KEY CONTRIBUTIONS</strong></h2>
